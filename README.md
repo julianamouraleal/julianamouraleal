@@ -1,16 +1,26 @@
-## Hi there 👋
+# 👋 Olá, eu sou a Juliana!
 
-<!--
-**julianamouraleal/julianamouraleal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou Quality Assurance com foco em testes manuais e automação com Cypress.
 
-Here are some ideas to get you started:
+Atualmente desenvolvendo projetos práticos para evoluir em:
+- Automação de Testes Web
+- Validação de Regras de Negócio
+- Estruturação de Cenários de Teste
+- Testes de Performance e Responsividade
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tecnologias
+
+- Cypress
+- JavaScript
+- Node.js
+- Git & GitHub
+- Testes Funcionais
+- Testes End-to-End
+
+## 📂 Projetos em Destaque
+
+🔹 Automação Lotorama  
+Validação estrutural, regras de negócio, estabilidade e performance.  
+👉 https://github.com/julianamouraleal/lotorama-tests
+
+Sempre buscando evoluir em qualidade, organização e boas práticas de teste 🚀
